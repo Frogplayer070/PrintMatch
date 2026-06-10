@@ -1,0 +1,77 @@
+.swipe-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 16px 0;
+  gap: 16px;
+}
+
+.swipe-screen__deck {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  height: 560px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.swipe-screen__empty,
+.swipe-screen__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 100%;
+  color: var(--text-muted);
+}
+
+.swipe-screen__empty span {
+  font-size: 48px;
+}
+
+.swipe-screen__empty button {
+  margin-top: 8px;
+  padding: 10px 24px;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.swipe-screen__empty button:hover {
+  background: var(--surface2);
+}
+
+.swipe-screen__spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.swipe-screen__hint {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 380px;
+  font-size: 12px;
+  color: var(--text-muted);
+  padding: 0 4px;
+}
+
+.swipe-screen__error {
+  font-size: 13px;
+  color: var(--dislike);
+  text-align: center;
+}
